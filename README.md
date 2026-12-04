@@ -208,3 +208,19 @@ Os arquivos GIF em `assets/` foram **criados especificamente para este README** 
 **[📖 Ver a documentação técnica completa](docs/HISTORICO_TECNICO.md)**
 
 </div>
+
+## 🤖 Inteligência artificial no desenvolvimento
+
+O Robô Byte SOS foi desenvolvido a partir do projeto original
+[Robô Assistente B13](https://github.com/marcosroquerosa/robo-assistente-b13).
+
+Durante o desenvolvimento, utilizamos ferramentas de IA como apoio:
+
+- 🟣 **Claude Code:** implementação de funcionalidades, revisão de código e testes automatizados.
+- 🟢 **ChatGPT (OpenAI):** auxílio na programação, depuração, integração com o Telegram, correção de problemas e documentação.
+- 🧪 **Testes práticos:** execução e validação das funcionalidades diretamente na TV Box, utilizando um celular Android.
+
+As ferramentas de IA auxiliaram no processo, enquanto a definição dos requisitos,
+a execução dos testes e a validação dos resultados foram conduzidas durante o desenvolvimento.
+
+📖 [Leia mais sobre o processo de desenvolvimento](docs/HISTORICO_TECNICO.md).

@@ -473,3 +473,38 @@ Complementar com inspeção segura de `git diff` **sem compartilhar chaves, toke
 - Não publicar os tokens reais, dados de reconhecimento facial, fotos da pessoa, arquivos `.env`, nem chaves de serviços de IA.
 
 **Nota de documentação:** horários de arquivos, resultados de testes e saídas de terminal são evidências do ambiente observado; não representam certificação de confiabilidade para uso assistivo real.
+
+## Ferramentas de inteligência artificial utilizadas
+
+### Claude Code
+
+Utilizado principalmente nas etapas iniciais de implementação e testes:
+
+- Ampliação das expressões de emergência em português brasileiro.
+- Implementação e revisão de padrões de reconhecimento.
+- Desenvolvimento de testes automatizados.
+- Identificação de falsos positivos e falsos negativos.
+- Apoio na configuração inicial dos alertas pelo Telegram.
+
+Durante a evolução do reconhecimento de emergências, foram executadas
+baterias de 137 casos, com um resultado relatado de 134 aprovações.
+
+### ChatGPT (OpenAI)
+
+Utilizado como ferramenta de apoio técnico, com orientações passo a passo:
+
+- Diagnóstico e correção de problemas na TV Box.
+- Integração dos níveis de emergência alta e média.
+- Implementação do envio de fotografias pelo Telegram.
+- Análise de falhas de conexão, áudio e memória.
+- Otimização da captura de fotografias.
+- Preparação do Git, GitHub e documentação.
+- Orientação para testes e validação das funcionalidades.
+
+### Validação humana
+
+Os resultados gerados com auxílio das ferramentas foram conferidos
+por meio da execução de comandos, análise de logs e testes práticos.
+
+A utilização de inteligência artificial não substitui a necessidade
+de verificar o funcionamento, a segurança e a confiabilidade do sistema.
