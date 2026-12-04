@@ -1,3 +1,15 @@
+## 🤝 De onde veio e quem merece crédito
+
+Este trabalho é uma **adaptação acadêmica** do projeto [**Robô Byte para BTV B13 — marcosroquerosa**](https://github.com/marcosroquerosa/robo-assistente-b13), que já oferecia a arquitetura de servidor, rosto, voz, câmera, reconhecimento facial, instalação e componentes de conversação.
+
+Preservamos os avisos e documentos do projeto original: [licença Apache 2.0](LICENSE), [NOTICE](NOTICE), [README original](README_ORIGINAL_B13.md), [guia da TV Box](LEIA-ME-B13.md) e [configuração do celular](CONFIGURAR-CELULAR.md).
+
+Os arquivos GIF em `assets/` foram **criados especificamente para este README** e não utilizam personagens, sprites ou conteúdos de terceiros.
+
+<div align="center">
+
+---
+
 <div align="center">
 
 <img src="assets/byte-hero.gif" alt="Robô Byte SOS: animação original de um robô, terminal e sinal de alerta" width="100%" />
@@ -188,16 +200,6 @@ A cópia do projeto preparada para GitHub não contém o Chat ID de teste fixo q
 - [ ] Identificação da pessoa por rosto, quando houver cadastro e consentimento.
 - [ ] Integração com contatos autorizados e mecanismos de escalonamento.
 - [ ] Avaliação de botão físico e detecção de quedas (exigem hardware/validação apropriados).
-
-## 🤝 De onde veio e quem merece crédito
-
-Este trabalho é uma **adaptação acadêmica** do projeto [**Robô Byte para BTV B13 — marcosroquerosa**](https://github.com/marcosroquerosa/robo-assistente-b13), que já oferecia a arquitetura de servidor, rosto, voz, câmera, reconhecimento facial, instalação e componentes de conversação.
-
-Preservamos os avisos e documentos do projeto original: [licença Apache 2.0](LICENSE), [NOTICE](NOTICE), [README original](README_ORIGINAL_B13.md), [guia da TV Box](LEIA-ME-B13.md) e [configuração do celular](CONFIGURAR-CELULAR.md).
-
-Os arquivos GIF em `assets/` foram **criados especificamente para este README** e não utilizam personagens, sprites ou conteúdos de terceiros.
-
-<div align="center">
 
 ---
 
