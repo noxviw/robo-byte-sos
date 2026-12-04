@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+modelos/
+dados/
+fotos/
+chave_web.txt
+*.wav
+
+# credenciais do Telegram (nunca versionar)
+*.env
+
+# Modelos de inteligência artificial baixados
+modelos/
+
+# Ambiente e arquivos temporários
+.venv/
+__pycache__/
+*.pyc
+*.bak*
